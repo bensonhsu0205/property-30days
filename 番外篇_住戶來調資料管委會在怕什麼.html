@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>番外 02｜住戶來調資料，管委會在怕什麼？｜寶哥說物業管理小常識</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--main:#1A6E8E;--accent:#5BC8E8;--text:#0D1F2D;--alt:#F0F8FC;--dark:#0a1628}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans TC',sans-serif;color:var(--text);background:#FFFFFF;line-height:1.8;text-align:left;font-size:16px}
+  .container{max-width:860px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:'Noto Serif TC',serif}
+
+  header{background:linear-gradient(135deg,#0a1628 0%,#1A6E8E 100%);color:#fff;padding:56px 0 48px}
+  .day-tag{display:inline-block;font-size:13px;letter-spacing:2px;color:var(--accent);border:1px solid rgba(91,200,232,.5);padding:4px 12px;border-radius:20px;margin-bottom:14px}
+  .chapter{font-size:15px;color:rgba(255,255,255,.75);margin-bottom:4px}
+  .chapter-sub{font-size:14px;color:rgba(255,255,255,.55);margin-bottom:22px}
+  header h1{font-size:36px;font-weight:900;line-height:1.35;margin-bottom:14px}
+  .lead{font-size:17px;color:rgba(255,255,255,.85)}
+
+  section{padding:48px 0}
+  section.alt{background:var(--alt)}
+  h2{font-size:24px;color:var(--main);margin-bottom:20px;padding-left:14px;border-left:4px solid var(--accent);line-height:1.4}
+  h3{font-size:18px;color:var(--main);margin:28px 0 12px}
+  p.note{font-size:14px;color:#4a5a66;margin-top:12px}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:#fff;border:1px solid #d6e9f1;border-top:4px solid var(--main);border-radius:8px;padding:20px 18px}
+  .card .num{font-family:'Noto Serif TC',serif;font-size:30px;font-weight:900;color:var(--accent);line-height:1}
+  .card .worry{font-size:14px;color:#5a6b77;margin-top:10px}
+  .card .ttl{font-size:19px;font-weight:700;margin:2px 0 4px}
+  .card .res{display:inline-block;font-size:13px;color:var(--main);background:#daeef6;padding:2px 10px;border-radius:12px;margin-bottom:10px}
+  .card p{font-size:15px}
+
+  .tbl-wrap{overflow-x:auto;border-radius:8px;border:1px solid #d6e9f1;background:#fff}
+  table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+  th{background:var(--main);color:#fff;text-align:left;padding:12px 14px;font-weight:700;white-space:nowrap}
+  td{padding:12px 14px;border-top:1px solid #e3eef3;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fbfd}
+  td.k{font-weight:700;white-space:nowrap}
+
+  .steps{list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #d6e9f1;border-radius:8px;padding:14px 16px 14px 60px;margin-bottom:10px;font-size:15px}
+  .steps li::before{content:counter(s);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:var(--main);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+  .steps b{color:var(--main)}
+
+  .mask-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .mask{background:#fff;border-radius:8px;padding:18px 20px;border:1px solid #d6e9f1}
+  .mask h4{font-size:16px;margin-bottom:8px}
+  .mask.yes h4{color:#b25b00}
+  .mask.no h4{color:var(--main)}
+  .mask ul{padding-left:20px;font-size:15px}
+  .mask li{margin-bottom:4px}
+
+  .checklist{list-style:none}
+  .checklist li{position:relative;padding:12px 14px 12px 44px;background:#fff;border:1px solid #d6e9f1;border-radius:6px;margin-bottom:10px;font-size:15px}
+  .checklist li::before{content:"";position:absolute;left:14px;top:15px;width:18px;height:18px;border:2px solid var(--main);border-radius:3px}
+
+  .letter{background:#fff;border-left:4px solid var(--accent);border-radius:0 6px 6px 0;padding:20px 22px;font-size:15px}
+  .letter p{margin-bottom:6px}
+
+  .flags{list-style:none}
+  .flags li{background:#fff;border:1px solid #f1d2b5;border-left:4px solid #d9822b;border-radius:0 6px 6px 0;padding:12px 16px;margin-bottom:10px;font-size:15px}
+
+  .quote-sec{background:#FFFFFF;padding:36px 0 40px}
+  .quote-inner{max-width:860px;margin:0 auto;padding:0 24px}
+  .quote-title{background:#FFFFFF;font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;color:#1A6E8E;text-align:left;margin-bottom:16px}
+  .quote-box{background:#daeef6;border-left:4px solid #5BC8E8;border-radius:0 6px 6px 0;padding:18px 20px;font-family:'Noto Sans TC',sans-serif;font-size:16px;font-weight:700;color:#0D1F2D}
+
+  footer{background:#0a1628;text-align:center;padding:40px 0 48px}
+  footer .brand{color:#fff;font-weight:700;font-size:17px}
+  footer .handle{color:#5BC8E8;font-size:15px;margin-top:2px}
+  footer .hr1{height:1px;background:rgba(91,200,232,.3);max-width:560px;margin:18px auto}
+  footer .meta{color:rgba(255,255,255,.35);font-size:13px}
+  footer .hr2{height:1px;background:rgba(91,200,232,.15);max-width:560px;margin:18px auto}
+  footer .tag{color:#5BC8E8;font-size:13px;margin-bottom:14px}
+  .disclaimer{max-width:560px;margin:0 auto;text-align:left}
+  .disclaimer .row{display:flex;gap:6px;color:rgba(255,255,255,.45);font-size:12.5px;line-height:1.7;margin-bottom:6px}
+  .disclaimer .num{width:20px;text-align:right;flex-shrink:0}
+
+  .back-btn{position:fixed;bottom:24px;left:20px;display:flex;align-items:center;gap:6px;background:#0a1628;color:#5BC8E8;text-decoration:none;padding:10px 18px;border-radius:24px;font-size:14px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .2s,background .2s;z-index:99}
+  .back-btn:hover{transform:translateY(-3px);background:#050d18}
+  .back-btn svg{width:16px;height:16px}
+
+  @media (max-width:720px){
+    header{padding:44px 0 36px}
+    header h1{font-size:28px}
+    section{padding:38px 0}
+    .cards,.mask-grid{grid-template-columns:1fr}
+    h2{font-size:21px}
+    .back-btn{padding:8px 14px;font-size:13px;bottom:18px;left:14px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <span class="day-tag">番外 02</span>
+    <div class="chapter">番外篇｜管委會實務</div>
+    <div class="chapter-sub">住戶申請文件，委員與物業怎麼接</div>
+    <h1>住戶來調資料，管委會在怕什麼？</h1>
+    <p class="lead">委員的擔心是真的，解法不能用錯。從收件、遮個資到表單把關，照這頁做，不踩雷也不起爭議。</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2>影片三重點</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="num">01</div>
+        <div class="worry">怕個資外流</div>
+        <div class="ttl">就遮個資</div>
+        <span class="res">不外流</span>
+        <p>住戶電話、地址、帳號不該被帶出去。遮掉後照樣提供，不是整份不給。</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <div class="worry">怕斷章取義</div>
+        <div class="ttl">就整份給、附說明</div>
+        <span class="res">不被截圖</span>
+        <p>只給一頁最容易被截圖亂解讀。整份提供，加一段管委會的說明，資料越完整越難被扭曲。</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <div class="worry">怕被告</div>
+        <div class="ttl">就把帳做清楚</div>
+        <span class="res">不留把柄</span>
+        <p>真正保護委員的，是帳目和會議紀錄經得起看。多簽幾次名，保護不了任何人。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>收到申請，每一步要注意什麼</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>項目</th><th>說明</th><th>常見問題</th></tr></thead>
+        <tbody>
+          <tr><td class="k">收件登記</td><td>記下收件日期、申請文件、申請方式</td><td>口頭申請也要請對方補書面，或由管理中心代為登記</td></tr>
+          <tr><td class="k">確認身分</td><td>第 35 條寫的是「利害關係人」</td><td>區分所有權人、承租人都可能是，看申請的文件跟他有沒有關係</td></tr>
+          <tr><td class="k">回覆時間</td><td>收件後在社區自訂的合理期限內回覆</td><td>建議把期限寫進閱覽辦法，避免拖延變成爭議</td></tr>
+          <tr><td class="k">個資遮蔽</td><td>第三人個資遮掉後提供</td><td>委員姓名與職稱、廠商名稱與金額，原則上不需要遮</td></tr>
+          <tr><td class="k">工本費</td><td>依社區公告標準收取</td><td>標準要事先公告，不能臨時開價</td></tr>
+          <tr><td class="k">不提供</td><td>要有正當理由，並以書面說明理由與依據</td><td>「涉及法律程序」不是第 35 條列的拒絕理由</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>常見誤解對照</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>委員常以為</th><th>實際上</th></tr></thead>
+        <tbody>
+          <tr><td>不給資料最安全</td><td>無正當理由不提供，主委或委員可能被主管機關處罰鍰</td></tr>
+          <tr><td>表單條件寫越多，越有保障</td><td>條件超過法律的部分沒有效力，只會讓住戶覺得被防</td></tr>
+          <tr><td>只給一頁就好，給少一點比較安全</td><td>給得越片段，越容易被截圖斷章取義</td></tr>
+          <tr><td>表單是物業公司做的，跟委員無關</td><td>以管委會名義發出的表單，責任在管委會，發出前要經過會議</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>相關法規依據</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>條號</th><th>內容摘要</th></tr></thead>
+        <tbody>
+          <tr><td class="k">條例第 35 條</td><td>利害關係人必要時，可請求閱覽或影印規約、公共基金餘額、會計憑證、會計帳簿、財務報表、欠繳情形、管委會及區權會會議紀錄，管理負責人或管委會不得拒絕</td></tr>
+          <tr><td class="k">條例第 36 條</td><td>管委會職務包括保管規約、會議紀錄、會計憑證、會計帳簿、財務報表等文件</td></tr>
+          <tr><td class="k">條例第 48 條</td><td>主任委員或管理委員無正當理由違反第 35 條者，由直轄市、縣（市）主管機關處罰鍰並限期改正</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>處理 SOP</h2>
+
+    <h3 style="margin-top:0">委員版｜收到申請的六個步驟</h3>
+    <ol class="steps">
+      <li><b>收件</b>：登記日期、文件名稱、申請方式（閱覽、影印或電子檔）</li>
+      <li><b>確認</b>：申請人是否為利害關係人，文件是否在第 35 條範圍內</li>
+      <li><b>回覆</b>：通知可閱覽或領取的時間地點，以及工本費金額</li>
+      <li><b>準備</b>：調出文件，遮蔽第三人個資，附上必要說明</li>
+      <li><b>提供</b>：現場閱覽或交付影本，請申請人簽收</li>
+      <li><b>紀錄</b>：留存申請與處理紀錄；不提供或部分提供，書面寫明理由與依據</li>
+    </ol>
+
+    <h3>個資遮蔽清單</h3>
+    <div class="mask-grid">
+      <div class="mask yes">
+        <h4>要遮</h4>
+        <ul>
+          <li>其他住戶的姓名、電話、身分證字號</li>
+          <li>銀行帳號、個人簽名、印章</li>
+          <li>個人廠商（自然人）的聯絡資料與帳號</li>
+          <li>欠繳人的姓名</li>
+        </ul>
+      </div>
+      <div class="mask no">
+        <h4>不用遮</h4>
+        <ul>
+          <li>主委、委員的姓名與職稱</li>
+          <li>廠商公司名稱、合約金額</li>
+          <li>決議內容、支出項目與金額</li>
+          <li>欠繳總金額、戶數（戶別依社區規定處理）</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>物業經理版｜表單發出去前，先檢查 5 件事</h3>
+    <ul class="checklist">
+      <li>表單上的每個條件，在條例或規約裡找得到依據嗎？</li>
+      <li>有沒有任何一條拒絕理由，超出第 35 條的範圍？</li>
+      <li>申請人簽名是不是只需要簽一次？</li>
+      <li>申請目的的選項，跟聲明事項有沒有互相矛盾？</li>
+      <li>這張表有沒有經過管委會會議通過，並寫進會議紀錄？</li>
+    </ul>
+
+    <h3>回覆住戶的通知範本</h3>
+    <div class="letter">
+      <p>○○先生／小姐您好：</p>
+      <p>您於○月○日申請閱覽／影印之○○文件，管委會已收件。</p>
+      <p>可閱覽時間為○月○日○時，地點為管理中心。</p>
+      <p>文件中涉及第三人個資的部分已依法遮蔽，影印工本費依社區公告收取。</p>
+      <p>如有任何問題，歡迎與管理中心聯繫。</p>
+      <p>○○社區管理委員會　敬上</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>紅旗清單｜申請表出現這些，要先改</h2>
+    <ul class="flags">
+      <li>同一份申請要簽名兩次以上</li>
+      <li>把「法律程序」「行政調查」列為可以拒絕的理由</li>
+      <li>「不得侵害其他住戶權益」這類模糊、範圍無限大的聲明</li>
+      <li>要求申請人附證明或詳細交代用途</li>
+      <li>沒有經過會議通過，就直接開始實施</li>
+      <li>沒有管委會回覆欄，也沒有「不提供理由」欄</li>
+    </ul>
+  </div>
+</section>
+
+<div class="quote-sec">
+  <div class="quote-inner">
+    <div class="quote-title">寶哥說</div>
+    <div class="quote-box">要防的是個資外流，不是防住戶。</div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="brand">寶哥說物業管理小常識</div>
+    <div class="handle">@bensonhsu0205</div>
+    <div class="hr1"></div>
+    <div class="meta">番外 02 ／ 番外篇：管委會實務 ／ 住戶來調資料，管委會在怕什麼？</div>
+    <div class="hr2"></div>
+    <div class="tag">番外 02 · 番外篇｜管委會實務篇</div>
+    <div class="disclaimer">
+      <div class="row"><span class="num">①</span><span>本頁內容為一般社區管理知識整理，實際個案仍應依權狀、建物圖說、規約、交屋文件、移交資料與主管機關認定為準。</span></div>
+      <div class="row"><span class="num">②</span><span>法規摘要依《公寓大廈管理條例》民國111年05月11日修正版整理，非法律意見或訴訟建議。</span></div>
+    </div>
+  </div>
+</footer>
+
+<a class="back-btn" href="https://bensonhsu0205.github.io/property-30days/">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  回主頁
+</a>
+
+</body>
+</html>

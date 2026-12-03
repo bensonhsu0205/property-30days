@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>番外 01｜調社區資料，要簽名五次？｜寶哥說物業管理小常識</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --main:#1A6E8E; --accent:#5BC8E8; --text:#0D1F2D; --alt:#F0F8FC; --dark:#0a1628;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans TC',sans-serif;color:var(--text);background:#FFFFFF;line-height:1.8;text-align:left;font-size:16px}
+  .container{max-width:860px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:'Noto Serif TC',serif}
+
+  /* Header */
+  header{background:linear-gradient(135deg,#0a1628 0%,#1A6E8E 100%);color:#fff;padding:56px 0 48px}
+  .day-tag{display:inline-block;font-size:13px;letter-spacing:2px;color:var(--accent);border:1px solid rgba(91,200,232,.5);padding:4px 12px;border-radius:20px;margin-bottom:14px}
+  .chapter{font-size:15px;color:rgba(255,255,255,.75);margin-bottom:4px}
+  .chapter-sub{font-size:14px;color:rgba(255,255,255,.55);margin-bottom:22px}
+  header h1{font-size:36px;font-weight:900;line-height:1.35;margin-bottom:14px}
+  .lead{font-size:17px;color:rgba(255,255,255,.85)}
+
+  section{padding:48px 0}
+  section.alt{background:var(--alt)}
+  h2{font-size:24px;color:var(--main);margin-bottom:20px;padding-left:14px;border-left:4px solid var(--accent);line-height:1.4}
+  h3{font-size:18px;color:var(--main);margin:26px 0 12px}
+  p.note{font-size:14px;color:#4a5a66;margin-top:12px}
+
+  /* Three cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:#fff;border:1px solid #d6e9f1;border-top:4px solid var(--main);border-radius:8px;padding:20px 18px}
+  .card .num{font-family:'Noto Serif TC',serif;font-size:30px;font-weight:900;color:var(--accent);line-height:1}
+  .card .ttl{font-size:19px;font-weight:700;margin:8px 0 4px}
+  .card .res{display:inline-block;font-size:13px;color:var(--main);background:#daeef6;padding:2px 10px;border-radius:12px;margin-bottom:10px}
+  .card p{font-size:15px}
+
+  /* Tables */
+  .tbl-wrap{overflow-x:auto;border-radius:8px;border:1px solid #d6e9f1;background:#fff}
+  table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+  th{background:var(--main);color:#fff;text-align:left;padding:12px 14px;font-weight:700;white-space:nowrap}
+  td{padding:12px 14px;border-top:1px solid #e3eef3;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fbfd}
+  td.k{font-weight:700;white-space:nowrap}
+  .ok{color:var(--main);font-weight:700}
+  .warn{color:#b25b00;font-weight:700}
+
+  /* SOP */
+  .sop-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .sop{background:#fff;border:1px solid #d6e9f1;border-radius:8px;padding:22px 20px}
+  .sop h3{margin-top:0}
+  .sop ol{padding-left:22px}
+  .sop li{margin-bottom:8px;font-size:15px}
+
+  /* Form sample */
+  .form-box{background:#fff;border:2px solid var(--main);border-radius:8px;padding:28px 26px;margin-top:8px}
+  .form-box h4{font-family:'Noto Serif TC',serif;font-size:20px;margin-bottom:6px}
+  .form-box .fsec{font-weight:700;color:var(--main);margin:16px 0 6px}
+  .form-box .line{font-size:15px;margin-bottom:4px}
+  .form-box hr{border:none;border-top:1px dashed #9cc7d8;margin:20px 0}
+  .form-box .sign{margin-top:14px;font-weight:700}
+  .badge-one{display:inline-block;background:var(--accent);color:var(--dark);font-size:12px;font-weight:700;padding:2px 10px;border-radius:12px;margin-left:8px;vertical-align:middle}
+  .letter{background:#fff;border-left:4px solid var(--accent);border-radius:0 6px 6px 0;padding:20px 22px;font-size:15px}
+  .letter p{margin-bottom:6px}
+  .print-btn{display:inline-block;margin-top:14px;background:var(--main);color:#fff;border:none;padding:8px 18px;border-radius:20px;font-family:inherit;font-size:14px;cursor:pointer}
+  .print-btn:hover{background:#155a74}
+
+  /* Checklist */
+  .checklist{list-style:none}
+  .checklist li{position:relative;padding:12px 14px 12px 44px;background:#fff;border:1px solid #d6e9f1;border-radius:6px;margin-bottom:10px;font-size:15px}
+  .checklist li::before{content:"";position:absolute;left:14px;top:15px;width:18px;height:18px;border:2px solid var(--main);border-radius:3px}
+
+  /* 寶哥說 */
+  .quote-sec{background:#FFFFFF;padding:36px 0 40px}
+  .quote-inner{max-width:860px;margin:0 auto;padding:0 24px}
+  .quote-title{background:#FFFFFF;font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;color:#1A6E8E;text-align:left;margin-bottom:16px}
+  .quote-box{background:#daeef6;border-left:4px solid #5BC8E8;border-radius:0 6px 6px 0;padding:18px 20px;font-family:'Noto Sans TC',sans-serif;font-size:16px;font-weight:700;color:#0D1F2D}
+
+  /* Footer */
+  footer{background:#0a1628;text-align:center;padding:40px 0 48px}
+  footer .brand{color:#fff;font-weight:700;font-size:17px}
+  footer .handle{color:#5BC8E8;font-size:15px;margin-top:2px}
+  footer .hr1{height:1px;background:rgba(91,200,232,.3);max-width:560px;margin:18px auto}
+  footer .meta{color:rgba(255,255,255,.35);font-size:13px}
+  footer .hr2{height:1px;background:rgba(91,200,232,.15);max-width:560px;margin:18px auto}
+  footer .tag{color:#5BC8E8;font-size:13px;margin-bottom:14px}
+  .disclaimer{max-width:560px;margin:0 auto;text-align:left}
+  .disclaimer .row{display:flex;gap:6px;color:rgba(255,255,255,.45);font-size:12.5px;line-height:1.7;margin-bottom:6px}
+  .disclaimer .num{width:20px;text-align:right;flex-shrink:0}
+
+  /* Back button */
+  .back-btn{position:fixed;bottom:24px;left:20px;display:flex;align-items:center;gap:6px;background:#0a1628;color:#5BC8E8;text-decoration:none;padding:10px 18px;border-radius:24px;font-size:14px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .2s,background .2s;z-index:99}
+  .back-btn:hover{transform:translateY(-3px);background:#050d18}
+  .back-btn svg{width:16px;height:16px}
+
+  @media (max-width:720px){
+    header{padding:44px 0 36px}
+    header h1{font-size:28px}
+    section{padding:38px 0}
+    .cards,.sop-grid{grid-template-columns:1fr}
+    h2{font-size:21px}
+    .form-box{padding:22px 18px}
+    .back-btn{padding:8px 14px;font-size:13px;bottom:18px;left:14px}
+  }
+
+  @media print{
+    body *{visibility:hidden}
+    #printForm,#printForm *{visibility:visible}
+    #printForm{position:absolute;left:0;top:0;width:100%;border:none}
+    .print-btn{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <span class="day-tag">番外 01</span>
+    <div class="chapter">番外篇｜住戶權益</div>
+    <div class="chapter-sub">社區文件申請，你的權利寫在哪裡</div>
+    <h1>調社區資料，要簽名五次？</h1>
+    <p class="lead">管委會可以訂流程，但不能把流程變成門檻。看懂這頁，你就知道哪些能調、怎麼申請、被拒絕怎麼辦。</p>
+  </div>
+</header>
+
+<!-- 影片三重點 -->
+<section>
+  <div class="container">
+    <h2>影片三重點</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="num">01</div>
+        <div class="ttl">查法條</div>
+        <span class="res">心裡有底</span>
+        <p>《公寓大廈管理條例》第 35 條列出的文件，管委會不能拒絕。不在清單上的，可以申請，但要看管委會怎麼處理。</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <div class="ttl">查規約</div>
+        <span class="res">問得有依據</span>
+        <p>先翻規約，看有沒有授權管委會訂閱覽辦法。有，就看內容有沒有超過法律；沒有，就問這張表是哪次會議通過的。</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <div class="ttl">留書面</div>
+        <span class="res">被拒有紀錄</span>
+        <p>不想簽對方的表，可以自己寫書面申請，寫清楚要哪份、閱覽還是影印、理由。記得留下對方簽收的證明。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 核心知識表 -->
+<section class="alt">
+  <div class="container">
+    <h2>哪些文件可以申請？</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>文件</th><th>能不能申請</th><th>常見問題</th></tr></thead>
+        <tbody>
+          <tr><td class="k">規約</td><td><span class="ok">第 35 條有列</span>，管委會不得拒絕</td><td>有修正過的話，連修正紀錄一起申請</td></tr>
+          <tr><td class="k">區權會會議紀錄</td><td><span class="ok">第 35 條有列</span></td><td>寫清楚是哪一次會議</td></tr>
+          <tr><td class="k">管委會會議紀錄</td><td><span class="ok">第 35 條有列</span></td><td>尚未定稿的可以說明還沒完成，已經公告的不能用這個理由拒絕</td></tr>
+          <tr><td class="k">財務報表、會計帳簿、會計憑證</td><td><span class="ok">第 35 條有列</span></td><td>憑證上的廠商、住戶個資可以遮蔽</td></tr>
+          <tr><td class="k">公共基金餘額</td><td><span class="ok">第 35 條有列</span></td><td>不需要等區權會才能看</td></tr>
+          <tr><td class="k">欠繳情形</td><td><span class="ok">第 35 條有列</span></td><td>欠繳人個資要遮蔽，看的是金額與戶數</td></tr>
+          <tr><td class="k">寵物管理辦法</td><td><span class="warn">沒有單獨列出</span></td><td>區權會通過的，看會議紀錄；規約授權管委會訂的，看管委會會議紀錄</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 常見誤解 -->
+<section>
+  <div class="container">
+    <h2>常見誤解對照</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>很多人以為</th><th>實際上</th></tr></thead>
+        <tbody>
+          <tr><td>管委會說要簽，就一定要簽</td><td>法條沒有「簽聲明書」這個條件，管委會可以訂流程，但不能變成門檻</td></tr>
+          <tr><td>申請表簽越多次越有保障</td><td>簽一次就有效，簽五次不會多一分效力</td></tr>
+          <tr><td>要打官司，管委會就可以不給</td><td>第 35 條沒有把「法律程序」列為可以拒絕的理由</td></tr>
+          <tr><td>遮掉個資就是在藏資料</td><td>遮蔽個資是保護其他住戶，是合理的處理方式</td></tr>
+          <tr><td>收影印費就是刁難</td><td>收合理的工本費是正常的</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 法規依據 -->
+<section class="alt">
+  <div class="container">
+    <h2>相關法規依據</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>條號</th><th>內容摘要</th></tr></thead>
+        <tbody>
+          <tr><td class="k">條例第 35 條</td><td>利害關係人必要時，可請求閱覽或影印規約、公共基金餘額、會計憑證、會計帳簿、財務報表、欠繳情形、管委會會議紀錄及區權會會議紀錄，管理負責人或管委會不得拒絕</td></tr>
+          <tr><td class="k">條例第 36 條</td><td>管委會職務包括保管規約、會議紀錄、會計憑證、會計帳簿、財務報表等文件</td></tr>
+          <tr><td class="k">條例第 48 條</td><td>主任委員或管理委員無正當理由違反第 35 條者，由直轄市、縣（市）主管機關處罰鍰並限期改正</td></tr>
+          <tr><td class="k">規約範本第 27 條<br><span style="font-weight:400;font-size:13px">（內政部範本，參考）</span></td><td>利害關係人得提出書面理由請求閱覽或影印；文件保管及閱覽規定可選擇授權管委會訂定</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SOP -->
+<section>
+  <div class="container">
+    <h2>處理 SOP</h2>
+    <div class="sop-grid">
+      <div class="sop">
+        <h3>住戶版｜我要申請</h3>
+        <ol>
+          <li>先確認要的文件在不在第 35 條清單上</li>
+          <li>翻規約，看有沒有授權管委會訂閱覽辦法</li>
+          <li>填社區的申請表，或自己寫書面申請</li>
+          <li>寫清楚文件名稱、日期或期間、閱覽或影印、理由</li>
+          <li>送件時留下簽收或收件證明</li>
+          <li>約時間閱覽，影印工本費自己負擔</li>
+        </ol>
+      </div>
+      <div class="sop">
+        <h3>委員版｜住戶來申請</h3>
+        <ol>
+          <li>收件，記下收件日期</li>
+          <li>確認申請人是利害關係人</li>
+          <li>回覆可以閱覽或領取的時間地點</li>
+          <li>涉及第三人個資的部分先遮蔽</li>
+          <li>依公告標準收取工本費</li>
+          <li>不提供或部分提供，用書面寫明理由與依據</li>
+        </ol>
+      </div>
+    </div>
+
+    <h3>申請表範例 <span class="badge-one">全份只簽一次</span></h3>
+    <div class="form-box" id="printForm">
+      <h4>社區文件閱覽／影印申請表</h4>
+      <div class="line">申請日期：＿＿年＿＿月＿＿日</div>
+
+      <div class="fsec">一、申請人</div>
+      <div class="line">姓名：＿＿＿＿＿＿＿＿</div>
+      <div class="line">身分：□區分所有權人　□承租人　□其他利害關係人</div>
+      <div class="line">戶別：＿＿棟＿＿樓之＿＿</div>
+      <div class="line">聯絡電話：＿＿＿＿＿＿＿＿</div>
+
+      <div class="fsec">二、申請文件（可複選，請註明期間或日期）</div>
+      <div class="line">□規約（含修正紀錄）</div>
+      <div class="line">□區權會會議紀錄（＿＿＿＿＿）</div>
+      <div class="line">□管委會會議紀錄（＿＿＿＿＿）</div>
+      <div class="line">□財務報表（＿＿＿＿＿）</div>
+      <div class="line">□公共基金餘額</div>
+      <div class="line">□其他：＿＿＿＿＿＿＿＿</div>
+
+      <div class="fsec">三、申請方式</div>
+      <div class="line">□閱覽　□影印　□電子檔</div>
+
+      <div class="fsec">四、申請理由（簡述即可）</div>
+      <div class="line">＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div>
+
+      <div class="fsec">五、說明</div>
+      <div class="line">涉及第三人個資的部分，將依法遮蔽後提供。影印工本費依社區公告標準收取。</div>
+
+      <div class="sign">申請人簽名：＿＿＿＿＿＿＿＿</div>
+
+      <hr>
+      <div class="fsec">管委會回覆欄</div>
+      <div class="line">收件日期：＿＿年＿＿月＿＿日</div>
+      <div class="line">約定閱覽或領取時間：＿＿＿＿＿＿＿＿</div>
+      <div class="line">處理結果：□全部提供　□部分提供　□不提供</div>
+      <div class="line">部分提供或不提供之理由及依據：＿＿＿＿＿＿＿＿</div>
+      <div class="line">經辦人：＿＿＿＿＿＿　委員：＿＿＿＿＿＿</div>
+      <button class="print-btn" onclick="window.print()">列印這張申請表</button>
+    </div>
+
+    <h3>不想填社區的表？自己寫一份</h3>
+    <div class="letter">
+      <p>致　○○社區管理委員會：</p>
+      <p>本人為○棟○樓○號區分所有權人，依《公寓大廈管理條例》第 35 條，申請閱覽並影印下列文件：</p>
+      <p>一、社區規約（含修正紀錄）</p>
+      <p>二、○年○月○日區分所有權人會議紀錄</p>
+      <p>申請理由：了解社區規範及決議內容。</p>
+      <p>請於收件後告知可閱覽的時間及地點，影印工本費由本人負擔。</p>
+      <p>申請人：○○○　（簽名）　日期：○年○月○日</p>
+    </div>
+  </div>
+</section>
+
+<!-- 紅旗確認清單 -->
+<section class="alt">
+  <div class="container">
+    <h2>被拒絕前，先確認 5 件事</h2>
+    <ul class="checklist">
+      <li>申請的文件在第 35 條的清單上嗎？</li>
+      <li>申請是書面送出的嗎？有對方簽收或收件的證明嗎？</li>
+      <li>管委會有沒有用書面說明拒絕的理由？</li>
+      <li>拒絕的理由是「遮蔽個資」，還是直接不給？</li>
+      <li>自己社區的規約，有沒有授權管委會訂閱覽辦法？</li>
+    </ul>
+    <p class="note">五項都確認過還是拿不到資料，可以向直轄市、縣（市）的公寓大廈主管機關陳情。</p>
+  </div>
+</section>
+
+<!-- 寶哥說 -->
+<div class="quote-sec">
+  <div class="quote-inner">
+    <div class="quote-title">寶哥說</div>
+    <div class="quote-box">權利寫在法條上，不是寫在申請單上。</div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="brand">寶哥說物業管理小常識</div>
+    <div class="handle">@bensonhsu0205</div>
+    <div class="hr1"></div>
+    <div class="meta">番外 01 ／ 番外篇：住戶權益 ／ 調社區資料，要簽名五次？</div>
+    <div class="hr2"></div>
+    <div class="tag">番外 01 · 番外篇｜住戶權益篇</div>
+    <div class="disclaimer">
+      <div class="row"><span class="num">①</span><span>本頁內容為一般社區管理知識整理，實際個案仍應依權狀、建物圖說、規約、交屋文件、移交資料與主管機關認定為準。</span></div>
+      <div class="row"><span class="num">②</span><span>法規摘要依《公寓大廈管理條例》民國111年05月11日修正版整理，非法律意見或訴訟建議。</span></div>
+    </div>
+  </div>
+</footer>
+
+<a class="back-btn" href="https://bensonhsu0205.github.io/property-30days/">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  回主頁
+</a>
+
+</body>
+</html>
