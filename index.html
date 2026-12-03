@@ -796,7 +796,14 @@ async function getUploadedFiles() {
 }
 
 function bonusKey(file) {
-  return 'benson-p30-bonus-' + file.replace(/\.html$/i, '').replace(/[^a-zA-Z0-9]/g, '').slice(0, 60);
+  // 中文檔名會被濾光，改用檔名雜湊（FNV-1a），每篇番外各自計數
+  const name = file.replace(/\.html$/i, '');
+  let h = 0x811c9dc5;
+  for (let i = 0; i < name.length; i++) {
+    h ^= name.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return 'benson-p30-bonus-' + h.toString(16).padStart(8, '0');
 }
 
 function renderBonus(bonusList) {
